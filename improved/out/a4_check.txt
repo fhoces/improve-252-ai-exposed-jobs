@@ -1,0 +1,5 @@
+rows 145860 ; months 130 ; states 51
+missing employment: rule A 48 cells; rule B 53
+zero-claimant cells 5123 ; of them 2020-01 to 2025-10: 2933 in 11 jurisdictions
+  by jurisdiction: {'CA': 1190, 'VT': 1063, 'CT': 365, 'KY': 114, 'DE': 64, 'KS': 58, 'NH': 51, 'AK': 17, 'DC': 6, 'NE': 3, 'SD': 2}
+median risk (rule A) by year: {2015: 0.0362, 2016: 0.0338, 2017: 0.0302, 2018: 0.0264, 2019: 0.0245, 2020: 0.0982, 2021: 0.0392, 2022: 0.0185, 2023: 0.0232, 2024: 0.0245, 2025: 0.0259}

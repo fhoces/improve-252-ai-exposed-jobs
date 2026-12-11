@@ -1,0 +1,25 @@
+Table S1 rows parsed: 923 ; groups: 22
+ soc2                                          title      llm  llm_printed   n  n_printed  diff
+   11                                     Management 0.463339        0.463  56         56   0.0
+   13              Business and Financial Operations 0.524021        0.524  48         48   0.0
+   15                      Computer and Mathematical 0.740750        0.741  36         36   0.0
+   17                   Architecture and Engineering 0.490607        0.491  56         56   0.0
+   19             Life, Physical, and Social Science 0.461350        0.461  60         60   0.0
+   21                   Community and Social Service 0.318071        0.318  14         14   0.0
+   23                                          Legal 0.485143        0.485   7          7   0.0
+   25            Educational Instruction and Library 0.432984        0.433  62         62   0.0
+   27 Arts, Design, Entertainment, Sports, and Media 0.470975        0.471  40         40   0.0
+   29         Healthcare Practitioners and Technical 0.341461        0.341  89         89   0.0
+   31                             Healthcare Support 0.238526        0.239  19         19   0.0
+   33                             Protective Service 0.284231        0.284  26         26   0.0
+   35           Food Preparation and Serving Related 0.146000        0.146  16         16   0.0
+   37  Building and Grounds Cleaning and Maintenance 0.121375        0.121   8          8   0.0
+   39                      Personal Care and Service 0.205871        0.206  31         31   0.0
+   41                              Sales and Related 0.461864        0.462  22         22   0.0
+   43              Office and Administrative Support 0.601667        0.602  51         51   0.0
+   45                 Farming, Fishing, and Forestry 0.134083        0.134  12         12   0.0
+   47                    Construction and Extraction 0.069131        0.069  61         61   0.0
+   49          Installation, Maintenance, and Repair 0.133400        0.133  50         50   0.0
+   51                                     Production 0.128037        0.128 107        107   0.0
+   53             Transportation and Material Moving 0.216808        0.217  52         52   0.0
+CHECK Table S2: means equal to printed 3 decimals in 22 of 22; counts equal in 22 of 22; largest raw gap 0.00047

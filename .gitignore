@@ -1,0 +1,14 @@
+improved/raw/
+improved/inputs/oews/
+improved/inputs/*.tsv
+improved/inputs/claims_major.csv
+improved/inputs/oews_major.csv
+improved/inputs/table_s*.csv
+improved/inputs/exposure_tier*.csv
+improved/out/risk_monthly.csv
+improved/out/gate_companion.csv
+*.pdf
+*.zip
+*.xlsx
+__pycache__/
+venv/

@@ -1,0 +1,8 @@
+duplicate (st, rptdate): 0
+2015-01 to 2025-10, 51 jurisdictions: rows 6630 ; sex total equals age total in 1.0 of rows
+occupation sum / sex total: median 0.9456 ; p10 0.604 ; p90 0.9967 ; share of rows within 5 percent of 1: 0.484
+example OH 2019-03-31: occupation sum 63325 total (sex) 63452
+rows where occupation sum is under 80 percent of total, by state (top 12):
+{'WV': 130, 'KY': 130, 'PA': 127, 'KS': 122, 'GA': 118, 'AK': 100, 'CT': 94, 'NY': 67, 'VT': 56, 'NE': 54, 'DC': 52, 'TN': 42}
+months per state in window: {'count': 51.0, 'mean': 130.0, 'std': 0.0, 'min': 130.0, '25%': 130.0, '50%': 130.0, '75%': 130.0, 'max': 130.0}
+claims_major.csv rows 145860

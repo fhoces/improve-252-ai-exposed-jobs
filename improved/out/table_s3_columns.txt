@@ -1,0 +1,13 @@
+Table S3 parsed: 22 groups x 10 columns ['DE', 'CT', 'CA', 'NE', 'KY', 'NH', 'VT', 'AK', 'KS', 'SD']; total 2901 zero months (text: 2,901)
+ours, same window: 2933 zero months in 11 jurisdictions ['AK', 'CA', 'CT', 'DC', 'DE', 'KS', 'KY', 'NE', 'NH', 'SD', 'VT']
+printed column -> our column with the smallest sum of absolute differences over the 22 groups (and the difference under the printed label):
+  DE: best ours CA (diff 0); under its own label 1172; printed total 1190
+  CT: best ours KY (diff 3); under its own label 288; printed total 111
+  CA: best ours VT (diff 22); under its own label 613; printed total 1041
+  NE: best ours CT (diff 0); under its own label 362; printed total 365
+  KY: best ours DE (diff 0); under its own label 108; printed total 64
+  NH: best ours KS (diff 0); under its own label 109; printed total 58
+  VT: best ours SD (diff 0); under its own label 1061; printed total 2
+  AK: best ours AK (diff 0); under its own label 0; printed total 17
+  KS: best ours NE (diff 0); under its own label 61; printed total 3
+  SD: best ours NH (diff 1); under its own label 52; printed total 50

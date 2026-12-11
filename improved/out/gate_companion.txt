@@ -1,0 +1,14 @@
+companion cells 2015 to 2020: 76525 (50 jurisdictions: missing from the deposit ['DC']); matched to ours: 76525
+claim counts: companion equals ours in 1.0000 of cells (76525 of 76525)
+rule A (OEWS year: May y serves Jan to Dec of y): cells 76525; median ratio companion/ours 0.0164; share within 1 percent 0.00003; p10 0.0059 p90 0.0508
+rule B (OEWS year: May y serves June y to May y+1): cells 76525; median ratio companion/ours 0.0163; share within 1 percent 0.00003; p10 0.0059 p90 0.0507
+GATE (median within 2 percent of 1 and at least half within 1 percent): FAIL, Stop S3
+employment implied by the companion risk under Eq. S3, over OEWS TOT_EMP (rule A): median 64.1, p10 20.8, p90 188.8
+within a state, group and year (one OEWS value under Eq. S3) the implied employment varies by a median factor of 1.58 (max/min over months)
+correlation of log risk, companion vs ours: pooled 0.804
+example, Ohio, computer and mathematical (15), 2020: month, claims (both), companion risk, ours (rule A)
+  1: 1102 0.000799 0.027915
+  4: 7061 0.001471 0.155405
+  7: 6083 0.001476 0.136826
+
+RULING (coordinating agent, 2026-12-10, on the S3 stop): the deposit is used as a check only (the project lead's answer). It checks the claim counts, which match in all cells (passed). It cannot check the employment denominator: its risk is not Eq. S3 on annual OEWS employment, so the risk comparison is not informative. Rule A stays the default OEWS year rule; rule B is run as diagnostic (b).

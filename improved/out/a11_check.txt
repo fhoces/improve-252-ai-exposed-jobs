@@ -1,0 +1,6 @@
+full_labelset.tsv: 19265 task rows, 923 occupations; duplicate (code, task id) rows: 0
+beta column equals the GPT-4 label mapped E1=1, E2=0.5, E0=0 in 1.0000 of rows
+e_gpt4: Table S1 occupations found 923 of 923; values equal at 3 decimals 923; task counts equal 923; largest gap 0.000. Table S2: 22 of 22 at printed digits, 22 of 22 within 0.002; largest gap 0.0004
+e_gpt4_alt: Table S1 occupations found 923 of 923; values equal at 3 decimals 143; task counts equal 923; largest gap 0.375. Table S2: 0 of 22 at printed digits, 0 of 22 within 0.002; largest gap 0.1563
+e_human: Table S1 occupations found 923 of 923; values equal at 3 decimals 130; task counts equal 923; largest gap 0.634. Table S2: 0 of 22 at printed digits, 0 of 22 within 0.002; largest gap 0.1434
+TIER 2 PASSES with e_gpt4 (22 of 22 at the printed digits)

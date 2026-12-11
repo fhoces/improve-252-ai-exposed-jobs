@@ -1,0 +1,25 @@
+Public inputs used on 10 December 2026 (sha256 of the copies used)
+
+ar203.csv  US Department of Labor, ETA 203 "Characteristics of the Insured Unemployed", all states, monthly
+  https://oui.doleta.gov/unemploy/csv/ar203.csv
+  660e7ac7621f5a21fb3be7e19383e2787d5b407937391ba28243760268d6907d
+  Column map: ET Handbook 402 data maps, https://oui.doleta.gov/dmstree/handbooks/402/402_4/4024c6/4024c6.pdf (ar203 on PDF pages 5 and 6)
+  b0508b22d1561bd56a060e567923fa481d89f406fa3f4daf153aa137d81b17a3
+
+oesm14st.zip to oesm25st.zip  BLS Occupational Employment and Wage Statistics, May state files 2014 to 2025
+  https://www.bls.gov/oes/tables.htm (bls.gov refuses scripts: download in a browser)
+  Hashes of the twelve zips are listed in oews-SHA256.txt beside this file.
+
+full_labelset.tsv  Eloundou, Manning, Mishkin and Rock, "GPTs are GPTs" (Science, 2024), task-level exposure labels
+  public with that paper (GitHub repository openai/GPTs-are-GPTs); used for tier 2 only
+
+demoData_unemploymentRisk.csv  the first author's public repository mrfrank8176/unemploymentRisk on GitHub
+  used only as a check of the claim counts (equal in 76,525 of 76,525 cells)
+  9d28d4bf58fdecc6553f49bc8c963c7987b4ccb2fa17a3e05aa7f2c67677ecb7
+
+FEDFUNDS.csv  FRED, effective federal funds rate, monthly, https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS
+  used only for diagnostic (e); 7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849
+
+fig1a_points.csv  the 44 points of Fig. 1A read by the census project from the vector drawing of the paper's PDF
+  (page 6, panel A), each axis calibrated on six tick marks; the target of the match
+eta203_colmap.csv  the column map of ar203.csv to the 22 major occupation groups, written from the data map above

@@ -1,0 +1,73 @@
+OEWS state_M2014_dl.xlsx sheets=['state_dl'] rows=37717
+  columns: ['AREA', 'ST', 'STATE', 'OCC_CODE', 'OCC_TITLE', 'OCC_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_Q', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  group column: OCC_GROUP; values: {'detailed': 36475, 'major': 1188, 'total': 54}
+  major rows: 1188; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: ['**']
+OEWS state_M2015_dl.xlsx sheets=['state_dl'] rows=37642
+  columns: ['AREA', 'ST', 'STATE', 'OCC_CODE', 'OCC_TITLE', 'OCC_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_Q', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  group column: OCC_GROUP; values: {'detailed': 36400, 'major': 1188, 'total': 54}
+  major rows: 1188; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: ['**']
+OEWS state_M2016_dl.xlsx sheets=['state_dl'] rows=37561
+  columns: ['AREA', 'ST', 'STATE', 'OCC_CODE', 'OCC_TITLE', 'OCC_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_Q', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  group column: OCC_GROUP; values: {'detailed': 36319, 'major': 1188, 'total': 54}
+  major rows: 1188; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: []
+OEWS state_M2017_dl.xlsx sheets=['state_dl'] rows=36992
+  columns: ['AREA', 'ST', 'STATE', 'OCC_CODE', 'OCC_TITLE', 'OCC_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_Q', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  group column: OCC_GROUP; values: {'detailed': 35750, 'major': 1188, 'total': 54}
+  major rows: 1188; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: []
+OEWS state_M2018_dl.xlsx sheets=['state_dl'] rows=36897
+  columns: ['AREA', 'ST', 'STATE', 'OCC_CODE', 'OCC_TITLE', 'OCC_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_Q', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  group column: OCC_GROUP; values: {'detailed': 35656, 'major': 1187, 'total': 54}
+  major rows: 1187; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: []
+OEWS state_M2019_dl.xlsx sheets=['State_M2019_dl', 'Field Descriptions'] rows=36382
+  columns: ['AREA', 'AREA_TITLE', 'AREA_TYPE', 'NAICS', 'NAICS_TITLE', 'I_GROUP', 'OWN_CODE', 'OCC_CODE', 'OCC_TITLE', 'O_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_QUOTIENT', 'PCT_TOTAL', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  area type values: {'2': 35354, '3': 1028}
+  group column: O_GROUP; values: {'detailed': 35141, 'major': 1187, 'total': 54}
+  major rows: 1187; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: []
+OEWS state_M2020_dl.xlsx sheets=['State_M2020_dl', 'Field Descriptions', 'UpdateTime', 'Filler'] rows=36085
+  columns: ['AREA', 'AREA_TITLE', 'AREA_TYPE', 'PRIM_STATE', 'NAICS', 'NAICS_TITLE', 'I_GROUP', 'OWN_CODE', 'OCC_CODE', 'OCC_TITLE', 'O_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_QUOTIENT', 'PCT_TOTAL', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  area type values: {'2': 35069, '3': 1016}
+  group column: O_GROUP; values: {'detailed': 34843, 'major': 1188, 'total': 54}
+  major rows: 1188; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: []
+OEWS state_M2021_dl.xlsx sheets=['All May 2021 data', 'Field Descriptions', 'UpdateTime', 'Filler'] rows=37580
+  columns: ['AREA', 'AREA_TITLE', 'AREA_TYPE', 'PRIM_STATE', 'NAICS', 'NAICS_TITLE', 'I_GROUP', 'OWN_CODE', 'OCC_CODE', 'OCC_TITLE', 'O_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_QUOTIENT', 'PCT_TOTAL', 'PCT_RPT', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  area type values: {'2': 36561, '3': 1019}
+  group column: O_GROUP; values: {'detailed': 36338, 'major': 1188, 'total': 54}
+  major rows: 1188; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: ['**']
+OEWS state_M2022_dl.xlsx sheets=['All May 2022 data', 'Field Descriptions', 'UpdateTime', 'Filler'] rows=37569
+  columns: ['AREA', 'AREA_TITLE', 'AREA_TYPE', 'PRIM_STATE', 'NAICS', 'NAICS_TITLE', 'I_GROUP', 'OWN_CODE', 'OCC_CODE', 'OCC_TITLE', 'O_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_QUOTIENT', 'PCT_TOTAL', 'PCT_RPT', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  area type values: {'2': 36574, '3': 995}
+  group column: O_GROUP; values: {'detailed': 36327, 'major': 1188, 'total': 54}
+  major rows: 1188; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: ['**']
+OEWS state_M2023_dl.xlsx sheets=['state_M2023_dl', 'Field Descriptions', 'UpdateTime', 'Filler'] rows=37676
+  columns: ['AREA', 'AREA_TITLE', 'AREA_TYPE', 'PRIM_STATE', 'NAICS', 'NAICS_TITLE', 'I_GROUP', 'OWN_CODE', 'OCC_CODE', 'OCC_TITLE', 'O_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_QUOTIENT', 'PCT_TOTAL', 'PCT_RPT', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  area type values: {'2': 36643, '3': 1033}
+  group column: O_GROUP; values: {'detailed': 36434, 'major': 1188, 'total': 54}
+  major rows: 1188; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: ['**']
+OEWS state_M2024_dl.xlsx sheets=['state_M2024_dl', 'Field Descriptions', 'UpdateTime', 'Filler'] rows=37609
+  columns: ['AREA', 'AREA_TITLE', 'AREA_TYPE', 'PRIM_STATE', 'NAICS', 'NAICS_TITLE', 'I_GROUP', 'OWN_CODE', 'OCC_CODE', 'OCC_TITLE', 'O_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_QUOTIENT', 'PCT_TOTAL', 'PCT_RPT', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  area type values: {'2': 36600, '3': 1009}
+  group column: O_GROUP; values: {'detailed': 36367, 'major': 1188, 'total': 54}
+  major rows: 1188; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: []
+OEWS state_M2025_dl.xlsx sheets=['state_M2025_dl', 'Field Descriptions', 'UpdateTime', 'Filler'] rows=37408
+  columns: ['AREA', 'AREA_TITLE', 'AREA_TYPE', 'PRIM_STATE', 'NAICS', 'NAICS_TITLE', 'I_GROUP', 'OWN_CODE', 'OCC_CODE', 'OCC_TITLE', 'O_GROUP', 'TOT_EMP', 'EMP_PRSE', 'JOBS_1000', 'LOC_QUOTIENT', 'PCT_TOTAL', 'PCT_RPT', 'H_MEAN', 'A_MEAN', 'MEAN_PRSE', 'H_PCT10', 'H_PCT25', 'H_MEDIAN', 'H_PCT75', 'H_PCT90', 'A_PCT10', 'A_PCT25', 'A_MEDIAN', 'A_PCT75', 'A_PCT90', 'ANNUAL', 'HOURLY']
+  area type values: {'2': 36396, '3': 1012}
+  group column: O_GROUP; values: {'detailed': 36168, 'major': 1186, 'total': 54}
+  major rows: 1186; distinct major codes: ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']; areas: 54
+  TOT_EMP non-numeric values among major rows: []
+oews_major.csv: 14252 rows; states by year: {2014: 54, 2015: 54, 2016: 54, 2017: 54, 2018: 54, 2019: 54, 2020: 54, 2021: 54, 2022: 54, 2023: 54, 2024: 54, 2025: 54}
+  missing TOT_EMP (state, group, year) cells: 5
+ar203.csv rows=21712 columns=['st', 'rptdate', 'c1', 'c2', 'c3', 'c4', 'c12', 'c13', 'c14', 'c15', 'c16', 'c17', 'c18', 'c19', 'c20', 'c40', 'c41', 'c42', 'c43', 'c44', 'c45', 'c46', 'c47', 'c48', 'c49', 'c50', 'c51', 'c52', 'c53', 'c54', 'c55', 'c56', 'c57', 'c58', 'c59', 'c60', 'c61', 'c62', 'c63', 'c64', 'c65', 'c66', 'c67', 'c68', 'c69', 'c70', 'c71', 'c72', 'c73', 'c74', 'c75', 'c76', 'c77', 'c78', 'c79', 'c80', 'c81', 'c82', 'c83', 'c84', 'c85', 'c86', 'c87', 'c88', 'c89', 'c90', 'c91', 'c92', 'c93']
+  rptdate range 1991-10-31 to 2026-11-30; states (53): ['AK', 'AL', 'AR', 'AZ', 'CA', 'CO', 'CT', 'DC', 'DE', 'FL', 'GA', 'HI', 'IA', 'ID', 'IL', 'IN', 'KS', 'KY', 'LA', 'MA', 'MD', 'ME', 'MI', 'MN', 'MO', 'MS', 'MT', 'NC', 'ND', 'NE', 'NH', 'NJ', 'NM', 'NV', 'NY', 'OH', 'OK', 'OR', 'PA', 'PR', 'RI', 'SC', 'SD', 'TN', 'TX', 'UT', 'VA', 'VI', 'VT', 'WA', 'WI', 'WV', 'WY']
+  c1 (sample or population) values: {'P': 17412, 'S': 4297}
+  absent from the file though in the data map: c92 (Military Specific), c93 (INA occupation)
